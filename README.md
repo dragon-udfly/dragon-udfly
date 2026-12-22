@@ -26,13 +26,6 @@
   </a>
 </p>
 
-
----
-
-### ⚡ FUN FACT
-> **"It works on my machine... does it work everywhere else? Let’s find out together!"** > *— The Dragonfly's Debugging*
-
-
 ---
 <p align="center">
   <code>[ dragonfly // dragon-udfly]</code>
