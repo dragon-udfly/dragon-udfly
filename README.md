@@ -22,7 +22,7 @@
 ### 🛠️ SKILLS
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,python,laravel,php,mysql,docker,nginx,linux,git,postman,javascript,html,css,c,git,mongodb,nodejs,vscode,bash,powershell,stackoverflow,matlab" />
+    <img src="https://skillicons.dev/icons?i=java,python,mysql,git,postman,javascript,html,css,c,mongodb,vscode" />
   </a>
 </p>
 
